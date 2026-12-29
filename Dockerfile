@@ -20,4 +20,4 @@ COPY --from=builder /app/user-service .
 
 EXPOSE 8001
 
-ENTRYPOINT ["/app/user-service"]
+ENTRYPOINT ["/app/user-service", "serve"]
