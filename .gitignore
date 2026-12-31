@@ -1,3 +1,9 @@
 config.json
 .env
+.idea
+bin
+
+.env
+config.json
+
 *.exe
